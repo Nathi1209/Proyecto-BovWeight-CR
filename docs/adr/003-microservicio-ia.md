@@ -16,3 +16,5 @@ Decidimos separar el componente de IA en un
 ## Consecuencias
 - Positivo: El módulo de IA puede escalar de forma independiente y no afecta la estabilidad del backend principal.
 - Negativo: Introduce latencia de red adicional debido a la comunicación HTTP entre Laravel y Flask.
+
+

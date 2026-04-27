@@ -15,3 +15,7 @@ Decidimos utilizar - MySQL como motor de base de datos relacional.
 ## Consecuencias
 - Positivo: Facilidad para generar reportes estadísticos de peso por mes y alta compatibilidad con el servidor del proyecto.
 - Negativo: Requiere un diseño de esquema rígido (migraciones) que debe planificarse con cuidado.
+
+
+
+

@@ -15,3 +15,4 @@ Decidimos utilizar - Ionic con Vue.js para el desarrollo de una aplicación híb
 ## Consecuencias
 - Positivo: Una sola base de código para ambas plataformas y facilidad para usar la cámara mediante Capacitor.
 - Negativo: El rendimiento puede ser ligeramente inferior a una app nativa, aunque suficiente para el procesamiento de fotos.
+
